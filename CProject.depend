@@ -1,0 +1,24 @@
+# depslib dependency file v1.0
+1758980849 source:d:\emb course\cproject\main.c
+	<stdio.h>
+	<stdlib.h>
+	"SDB.h"
+	"STD.h"
+
+1758953040 d:\emb course\cproject\sdb.h
+	"STD.h"
+
+1758946381 d:\emb course\cproject\std.h
+
+1758983110 source:d:\emb course\cproject\sdb.c
+	<stdio.h>
+	<stdlib.h>
+	"STD.h"
+	"SDB.h"
+
+1758957333 source:d:\emb course\cproject\sdbapp.c
+	<stdio.h>
+	<stdlib.h>
+	"STD.h"
+	"SDB.h"
+
